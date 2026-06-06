@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>User Directory</h1>
+
+    <div class="toolbar">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Tìm theo tên hoặc email..."
+        >
+
+        <button id="addBtn">
+            Thêm User
+        </button>
+
+    </div>
+
+    <div id="loading"></div>
+
+    <div id="usersContainer"></div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
